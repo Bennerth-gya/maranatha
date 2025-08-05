@@ -9,6 +9,7 @@ import 'package:maranatha/common/widgets/list_tiles/user_profile_tile.dart';
 import 'package:maranatha/common/widgets/texts/section_heading.dart';
 import 'package:maranatha/features/personlization/screens/profile/profile.dart';
 import 'package:maranatha/features/personlization/screens/address/address.dart';
+import 'package:maranatha/features/shop/screens/cart/cart_screen.dart';
 import 'package:maranatha/utils/constants/colors.dart';
 import 'package:maranatha/utils/constants/sizes.dart';
 
@@ -52,7 +53,12 @@ class SettingsScreen extends StatelessWidget {
                     subTitle: 'Set shopping delivery address',
                     onTap: () => Get.to(() => const UserAddressScreen()),
                   ),
-                  const MaranathaSettingsMenuTile(icon: Iconsax.shopping_cart, title: 'My Cart', subTitle: 'Add, remove products and move to checkbox', ),
+                  MaranathaSettingsMenuTile(
+                    icon: Iconsax.shopping_cart, 
+                    title: 'My Cart', 
+                    subTitle: 'Add, remove products and move to checkout',
+                    onTap: () => Get.to(() => const CartScreen()),
+                  ),
                   const MaranathaSettingsMenuTile(icon: Iconsax.bag_tick, title: 'My Orders', subTitle: 'In-progress and Completed Orders', ),
                   const MaranathaSettingsMenuTile(icon: Iconsax.bank, title: 'Bank Account', subTitle: 'Withdraw balance to registered bank account', ),
                   const MaranathaSettingsMenuTile(icon: Iconsax.discount_shape, title: 'My Coupons', subTitle: 'List of all the discounted accounts', ),

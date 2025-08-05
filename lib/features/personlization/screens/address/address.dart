@@ -32,7 +32,7 @@ class UserAddressScreen extends StatelessWidget {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Icon(
+                const Icon(
                   Iconsax.location,
                   size: 80,
                   color: MaranathaColors.grey,
@@ -107,6 +107,7 @@ class UserAddressScreen extends StatelessWidget {
                   Container(
                     padding: const EdgeInsets.all(MaranathaSizes.md),
                     decoration: BoxDecoration(
+                      // ignore: deprecated_member_use
                       color: MaranathaColors.primaryColor.withOpacity(0.1),
                       borderRadius: BorderRadius.circular(MaranathaSizes.borderRadiusMd),
                       border: Border.all(color: MaranathaColors.primaryColor),
@@ -116,7 +117,7 @@ class UserAddressScreen extends StatelessWidget {
                       children: [
                         Row(
                           children: [
-                            Icon(
+                            const Icon(
                               Iconsax.tick_circle5,
                               color: MaranathaColors.primaryColor,
                               size: 20,

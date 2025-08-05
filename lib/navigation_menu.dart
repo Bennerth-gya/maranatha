@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
 import 'package:maranatha/features/personlization/screens/settings/settings.dart';
+import 'package:maranatha/features/shop/screens/cart/cart_screen.dart';
 import 'package:maranatha/features/shop/screens/home/home.dart';
 import 'package:maranatha/features/shop/screens/store/store.dart';
 import 'package:maranatha/features/shop/screens/wishlist/wishlist.dart';
@@ -25,10 +26,12 @@ class NavigationMenu extends StatelessWidget {
           selectedIndex: controller.selectedIndex.value,
           onDestinationSelected: (index) => controller.selectedIndex.value = index,
           backgroundColor: darkMode ? MaranathaColors.black : Colors.white,
+          // ignore: deprecated_member_use
           indicatorColor: darkMode ? MaranathaColors.white.withOpacity(0.1) : MaranathaColors.black.withOpacity(0.1),
           destinations: const[
              NavigationDestination(icon: Icon(Iconsax.home), label: 'Home'),
              NavigationDestination(icon: Icon(Iconsax.shop), label: 'Store'),
+             NavigationDestination(icon: Icon(Iconsax.shopping_bag), label: 'Cart'),
              NavigationDestination(icon: Icon(Iconsax.heart), label: 'Wishlist'),
              NavigationDestination(icon: Icon(Iconsax.user), label: 'Profile'),
           ]
@@ -45,6 +48,7 @@ class NavigationController extends GetxController{
   final screens = [
     const HomeScreen(),
     const StoreScreen(),
+    const CartScreen(),
     const FavouriteScreen(),
     const SettingsScreen(),
   ];
