@@ -1,5 +1,3 @@
-
-
 class MaranathaSizes {
   // < ------padding and margin sizes ---->
   static const double xs = 4.0;
@@ -9,9 +7,13 @@ class MaranathaSizes {
   static const double xl = 32.0;
 
   //< -------Icon Sizes -------->
+  // ignore: constant_identifier_names
   static const double Iconxs = 12.0;
+  // ignore: constant_identifier_names
   static const double Iconsm = 16.0;
+  // ignore: constant_identifier_names
   static const double Iconmd = 24.0;
+  // ignore: constant_identifier_names
   static const double Iconslg = 32.0;
 
   //< ----font Sizes------>
@@ -23,10 +25,10 @@ class MaranathaSizes {
   static const double buttonWeight = 18.0;
   static const double buttonRadius = 12.0;
   static const double buttonWidth = 120.0;
-  
+
   // < ------AppBar height ------>
   static const double appBarHeight = 56.0;
-  
+
   // < ------Default Spacing Between Section---->
   static const double defaultSpace = 24.0;
   static const double spaceBtwItems = 16.0;
@@ -39,7 +41,7 @@ class MaranathaSizes {
 
   // < ------ Divider height ------>
   static const double DividerHeight = 120.0;
-  
+
   // < ------ Product items dimensions ----->
   static const double productImageSize = 120.0;
   static const double productImageRadius = 16.0;
@@ -58,12 +60,10 @@ class MaranathaSizes {
 
   // < ------ Image carousel height ------>
   static const double imageCarouselHeight = 200.0;
-  
+
   //< --------Loading indicator size ------>
   static const double loadingIndicatorSize = 36.0;
 
   //< -------Grid view spacing-------->
   static const gridViewSpacing = 16.0;
-
-
 }

@@ -15,7 +15,7 @@ dependencies:
 
   # Utility Packages
   http: ^1.4.0
-  intl: 0.19.0
+  intl: 0.20.2
   logger: ^2.5.0
   url_launcher: ^6.2.5
   carousel_slider: ^5.0.0
@@ -48,7 +48,6 @@ flutter:
 
   assets:
     - assets/logos/
-    - assets/icons/brands/
     - assets/icons/categories/
     - assets/images/on_boarding_images/
     - assets/images/app-logo.jpg

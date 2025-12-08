@@ -21,8 +21,10 @@ class MaranathaCategoryTab extends StatelessWidget {
                 children: [
                   //<<------------------Brands------------------->>
       
-                  const MaranathaBrandShowcase(images: [MaranathaImages.promoBanner1, MaranathaImages.product1, MaranathaImages.promoBanner2],),
-                  const MaranathaBrandShowcase(images: [MaranathaImages.promoBanner1, MaranathaImages.product1, MaranathaImages.promoBanner2],),
+                  const MaranathaBrandShowcase(
+                    images: [MaranathaImages.promoBanner1, MaranathaImages.product1, MaranathaImages.promoBanner2],),
+                  const MaranathaBrandShowcase(
+                    images: [MaranathaImages.promoBanner1, MaranathaImages.product1, MaranathaImages.promoBanner2],),
 
                   const SizedBox(height: MaranathaSizes.spaceBtwItems,),
       
@@ -30,7 +32,8 @@ class MaranathaCategoryTab extends StatelessWidget {
                   MaranathaSectionHeading(title: 'You might like', onPressed: (){},),
                   const SizedBox(height: MaranathaSizes.spaceBtwItems,),
       
-                  MaranathaGridLayout(itemCount: 4, itemBuilder: (_, index) =>  MaranathaProductCartVertical(imageUrl:  MaranathaImages.menshirt,)),
+                  MaranathaGridLayout(itemCount: 4, itemBuilder: (_, index) => 
+                   const MaranathaProductCartVertical(imageUrl:  MaranathaImages.menshirt,), crossAxisCount: 4,),
                   const SizedBox(height: MaranathaSizes.spaceBtwSections,)
                 ],
               ),

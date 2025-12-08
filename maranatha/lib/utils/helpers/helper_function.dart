@@ -34,9 +34,9 @@ class MaranathaHelperFunctions {
   }
 
   static void showStatusBar(String message) {
-    ScaffoldMessenger.of(Get.context!).showSnackBar(
-      SnackBar(content: Text(message)),
-    );
+    ScaffoldMessenger.of(
+      Get.context!,
+    ).showSnackBar(SnackBar(content: Text(message)));
   }
 
   static void showAlert(String title, String message) {
@@ -50,7 +50,7 @@ class MaranathaHelperFunctions {
             TextButton(
               onPressed: () => Navigator.of(context).pop(),
               child: const Text('OK'),
-            )
+            ),
           ],
         );
       },
@@ -58,10 +58,7 @@ class MaranathaHelperFunctions {
   }
 
   static void navigateToScreen(BuildContext context, Widget screen) {
-    Navigator.push(
-      context,
-      MaterialPageRoute(builder: (_) => screen),
-    );
+    Navigator.push(context, MaterialPageRoute(builder: (_) => screen));
   }
 
   static String truncateText(String text, int maxLength) {
@@ -81,8 +78,10 @@ class MaranathaHelperFunctions {
   }
 
   static Color getTextColorWithOpacity(BuildContext context, double opacity) {
-    return isDarkMode(context) 
-        ? Colors.white.withOpacity(opacity) 
+    return isDarkMode(context)
+        // ignore: deprecated_member_use
+        ? Colors.white.withOpacity(opacity)
+        // ignore: deprecated_member_use
         : Colors.black.withOpacity(opacity);
   }
 
@@ -98,7 +97,10 @@ class MaranathaHelperFunctions {
     return MediaQuery.of(Get.context!).size.width;
   }
 
-  static String getFormattedDate(DateTime date, {String format = 'dd MMM yyyy'}) {
+  static String getFormattedDate(
+    DateTime date, {
+    String format = 'dd MMM yyyy',
+  }) {
     return DateFormat(format).format(date);
   }
 

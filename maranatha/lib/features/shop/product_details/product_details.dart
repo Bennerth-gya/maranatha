@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:get/utils.dart';
 import 'package:iconsax/iconsax.dart';
 import 'package:maranatha/common/widgets/texts/section_heading.dart';
 import 'package:maranatha/features/shop/product_details/product_attributes.dart';
@@ -18,9 +17,9 @@ class ProductDetailsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final dark = MaranathaHelperFunctions.isDarkMode(context);
+    MaranathaHelperFunctions.isDarkMode(context);
     return Scaffold(
-      bottomNavigationBar: MaranathaButtonAddToCart(),
+      bottomNavigationBar: const MaranathaButtonAddToCart(),
       body: SingleChildScrollView(
         child: Column(
           children: [
@@ -70,28 +69,43 @@ class ProductDetailsScreen extends StatelessWidget {
                   ),
                   //<<----------------------Description------------------>>
                   const MaranathaSectionHeading(title: 'Description'),
-                  const SizedBox(height: MaranathaSizes.spaceBtwItems,),
-                  ReadMoreText(
+                  const SizedBox(height: MaranathaSizes.spaceBtwItems),
+                  const ReadMoreText(
                     "This is a description for Blue Nike Steve less vest. There are more things that can be added but 1",
                     trimLines: 1,
                     trimMode: TrimMode.Line,
                     trimCollapsedText: 'Show more',
                     trimExpandedText: 'Less',
-                    moreStyle: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800),
-                    lessStyle: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800),
+                    moreStyle: TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w800,
+                    ),
+                    lessStyle: TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w800,
+                    ),
                   ),
 
                   //<<---------------------Reviews--------------------->>
                   const Divider(),
-                  const SizedBox(height: MaranathaSizes.spaceBtwItems,),
+                  const SizedBox(height: MaranathaSizes.spaceBtwItems),
                   Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      MaranathaSectionHeading(title: 'Reviews(199)', showActionButton: false,),
-                      IconButton(onPressed: () => Get.to(() => const MaranathaProductReviewScreen()), icon: const Icon(Iconsax.arrow_right_3, size: 18,))
+                      const MaranathaSectionHeading(
+                        title: 'Reviews(199)',
+                        showActionButton: false,
+                      ),
+                      IconButton(
+                        onPressed:
+                            () => Get.to(
+                              () => const MaranathaProductReviewScreen(),
+                            ),
+                        icon: const Icon(Iconsax.arrow_right_3, size: 18),
+                      ),
                     ],
                   ),
-                  const SizedBox(height: MaranathaSizes.spaceBtwSections,)
+                  const SizedBox(height: MaranathaSizes.spaceBtwSections),
                 ],
               ),
             ),

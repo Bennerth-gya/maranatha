@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:iconsax/iconsax.dart';
-import 'package:maranatha/utils/constants/colors.dart';
 import 'package:maranatha/utils/helpers/helper_function.dart';
 
 class MaranathaCartCounterIcon extends StatelessWidget {
@@ -20,7 +19,7 @@ class MaranathaCartCounterIcon extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isDark = MaranathaHelperFunctions.isDarkMode(context);
-    
+
     // Theme-aware colors
     final defaultIconColor = isDark ? Colors.white : Colors.black;
     final defaultCounterBgColor = isDark ? Colors.white : Colors.black;
@@ -29,9 +28,9 @@ class MaranathaCartCounterIcon extends StatelessWidget {
     return Stack(
       children: [
         IconButton(
-          onPressed: onPressed ?? () {}, 
+          onPressed: onPressed ?? () {},
           icon: Icon(
-            Iconsax.shopping_bag, 
+            Iconsax.shopping_bag,
             color: iconColor ?? defaultIconColor,
           ),
         ),
@@ -46,15 +45,15 @@ class MaranathaCartCounterIcon extends StatelessWidget {
             ),
             child: Center(
               child: Text(
-                '2', 
+                '2',
                 style: Theme.of(context).textTheme.labelLarge!.apply(
-                  color: counterTextColor ?? defaultCounterTextColor, 
+                  color: counterTextColor ?? defaultCounterTextColor,
                   fontSizeFactor: 0.8,
                 ),
               ),
             ),
-          )
-        )
+          ),
+        ),
       ],
     );
   }

@@ -27,7 +27,7 @@ class FavouriteScreen extends StatelessWidget {
           padding: const EdgeInsets.all(MaranathaSizes.defaultSpace),
           child: Column(
             children: [
-              MaranathaGridLayout(itemCount: 6, itemBuilder: (_, index) => const MaranathaProductCartVertical(imageUrl: MaranathaImages.heater,))
+              MaranathaGridLayout(itemCount: 6, itemBuilder: (_, index) => const MaranathaProductCartVertical(imageUrl: MaranathaImages.heater,), crossAxisCount: 2,)
             ],
           ),
           ),

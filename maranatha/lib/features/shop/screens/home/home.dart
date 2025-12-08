@@ -20,7 +20,6 @@ class HomeScreen extends StatelessWidget {
       // This is the standard way to have an AppBar at the top.
       // If MaranathaAppBar is designed to be used here, this is ideal.
       // appBar: const MaranathaAppBar(), // Uncomment this if MaranathaAppBar works as a direct AppBar
-
       body: SingleChildScrollView(
         child: Column(
           children: [
@@ -56,7 +55,7 @@ class HomeScreen extends StatelessWidget {
                       ],
                     ),
                   ),
-                  SizedBox(height: MaranathaSizes.spaceBtwSections,)
+                  SizedBox(height: MaranathaSizes.spaceBtwSections),
                 ],
               ),
             ),
@@ -69,24 +68,45 @@ class HomeScreen extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   // <<------------------Promo Slider----------------->>
-
                   const MaranathaPromoSlider(
                     banners: [
                       MaranathaImages.promoBanner1,
                       MaranathaImages.woodenbed,
-                      MaranathaImages.heater
+                      MaranathaImages.heater,
                     ],
+                  ),
+                  const SizedBox(height: MaranathaSizes.spaceBtwSections),
+                  GridView.builder(
+                    gridDelegate:
+                        const SliverGridDelegateWithFixedCrossAxisCount(
+                          crossAxisCount: 2,
+                          mainAxisSpacing: MaranathaSizes.gridViewSpacing,
+                          crossAxisSpacing: MaranathaSizes.gridViewSpacing,
+                          mainAxisExtent: 288,
+                        ),
+                    itemBuilder:
+                        (_, index) => const MaranathaProductCartVertical(
+                          imageUrl: MaranathaImages.redjordan,
+                        ),
                   ),
 
                   //<<------------------Heading--------------------->>
-
-                  MaranathaSectionHeading(title: 'Popular Products', onPressed: (){}),
-                  const SizedBox(height:10 ),
+                  MaranathaSectionHeading(
+                    title: 'Popular Products',
+                    onPressed: () {},
+                  ),
+                  const SizedBox(height: 10),
 
                   //<<------------------ Product Card Vertical---------------------->>
                   // Ensure MaranathaProductCartVertical is correctly imported and has required properties
-                  MaranathaGridLayout(itemCount: 2, itemBuilder: (_, index) => const MaranathaProductCartVertical(imageUrl: MaranathaImages.redjordan,)),
-
+                  MaranathaGridLayout(
+                    itemCount: 2,
+                    itemBuilder:
+                        (_, index) => const MaranathaProductCartVertical(
+                          imageUrl: MaranathaImages.redjordan,
+                        ),
+                    crossAxisCount: 4,
+                  ),
                 ],
               ),
             ),

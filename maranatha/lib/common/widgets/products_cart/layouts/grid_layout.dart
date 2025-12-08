@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:maranatha/utils/constants/sizes.dart';
 
-
 class MaranathaGridLayout extends StatelessWidget {
   const MaranathaGridLayout({
     super.key,
     required this.itemCount,
     required this.itemBuilder,
-    this.mainAxisExtent = 288,
+    this.mainAxisExtent = 288, required int crossAxisCount,
   });
   final int itemCount;
   final double? mainAxisExtent;

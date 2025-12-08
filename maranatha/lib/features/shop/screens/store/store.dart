@@ -57,7 +57,7 @@ class StoreScreen extends StatelessWidget {
                       mainAxisExtent: 80, 
                       itemBuilder: (_, index){
                       return  const MaranathaBrandCard();
-                    })
+                    }, crossAxisCount: 2,)
                   ],
                 ),
               ),

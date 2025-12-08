@@ -12,48 +12,50 @@ class MaranathaButtonAddToCart extends StatelessWidget {
   Widget build(BuildContext context) {
     final dark = MaranathaHelperFunctions.isDarkMode(context);
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: MaranathaSizes.defaultSpace, vertical: MaranathaSizes.defaultSpace / 2),
+      padding: const EdgeInsets.symmetric(
+        horizontal: MaranathaSizes.defaultSpace,
+        vertical: MaranathaSizes.defaultSpace / 2,
+      ),
       decoration: BoxDecoration(
         color: dark ? MaranathaColors.darkerGrey : MaranathaColors.light,
-        borderRadius: BorderRadius.only(
+        borderRadius: const BorderRadius.only(
           topLeft: Radius.circular(MaranathaSizes.cardRadiusLg),
-          topRight: Radius.circular(MaranathaSizes.cardRadiusLg)
-        )
+          topRight: Radius.circular(MaranathaSizes.cardRadiusLg),
+        ),
       ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           Row(
             children: [
-              MaranathaCircularIcon(
+              const MaranathaCircularIcon(
                 icon: Iconsax.minus,
                 backgroundColor: MaranathaColors.darkerGrey,
                 width: 40,
                 height: 40,
                 color: MaranathaColors.white,
-                ),
-                const SizedBox(width: MaranathaSizes.spaceBtwItems,),
-            Text('2', style: Theme.of(context).textTheme.titleSmall,),
-            const SizedBox(width: MaranathaSizes.spaceBtwItems),
-            const MaranathaCircularIcon(
-            icon: Iconsax.add,
-            backgroundColor: MaranathaColors.black,
-            width: 40,
-            height: 40,
-            color: MaranathaColors.white,
-            ),
+              ),
+              const SizedBox(width: MaranathaSizes.spaceBtwItems),
+              Text('2', style: Theme.of(context).textTheme.titleSmall),
+              const SizedBox(width: MaranathaSizes.spaceBtwItems),
+              const MaranathaCircularIcon(
+                icon: Iconsax.add,
+                backgroundColor: MaranathaColors.black,
+                width: 40,
+                height: 40,
+                color: MaranathaColors.white,
+              ),
             ],
           ),
           ElevatedButton(
-          onPressed: (){}, 
-          style: ElevatedButton.styleFrom(
-            padding: const EdgeInsets.all(MaranathaSizes.md),
-            backgroundColor: MaranathaColors.black,
-            side: const BorderSide(color: MaranathaColors.black),
+            onPressed: () {},
+            style: ElevatedButton.styleFrom(
+              padding: const EdgeInsets.all(MaranathaSizes.md),
+              backgroundColor: MaranathaColors.black,
+              side: const BorderSide(color: MaranathaColors.black),
+            ),
+            child: const Text('Add to cart'),
           ),
-          child: Text('Add to cart'),
-          )
-            
         ],
       ),
     );
