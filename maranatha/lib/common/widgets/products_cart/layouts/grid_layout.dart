@@ -6,7 +6,8 @@ class MaranathaGridLayout extends StatelessWidget {
     super.key,
     required this.itemCount,
     required this.itemBuilder,
-    this.mainAxisExtent = 288, required int crossAxisCount,
+    this.mainAxisExtent = 288,
+    required int crossAxisCount,
   });
   final int itemCount;
   final double? mainAxisExtent;

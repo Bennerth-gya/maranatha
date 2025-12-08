@@ -14,31 +14,49 @@ class MaranathaCategoryTab extends StatelessWidget {
     return ListView(
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
-      children:[
-         Padding(
-              padding: const EdgeInsets.all(MaranathaSizes.defaultSpace),
-              child: Column(
-                children: [
-                  //<<------------------Brands------------------->>
-      
-                  const MaranathaBrandShowcase(
-                    images: [MaranathaImages.promoBanner1, MaranathaImages.product1, MaranathaImages.promoBanner2],),
-                  const MaranathaBrandShowcase(
-                    images: [MaranathaImages.promoBanner1, MaranathaImages.product1, MaranathaImages.promoBanner2],),
-
-                  const SizedBox(height: MaranathaSizes.spaceBtwItems,),
-      
-                  // <<--------------------Products-------------------->>
-                  MaranathaSectionHeading(title: 'You might like', onPressed: (){},),
-                  const SizedBox(height: MaranathaSizes.spaceBtwItems,),
-      
-                  MaranathaGridLayout(itemCount: 4, itemBuilder: (_, index) => 
-                   const MaranathaProductCartVertical(imageUrl:  MaranathaImages.menshirt,), crossAxisCount: 4,),
-                  const SizedBox(height: MaranathaSizes.spaceBtwSections,)
+      children: [
+        Padding(
+          padding: const EdgeInsets.all(MaranathaSizes.defaultSpace),
+          child: Column(
+            children: [
+              //<<------------------Brands------------------->>
+              const MaranathaBrandShowcase(
+                images: [
+                  MaranathaImages.promoBanner1,
+                  MaranathaImages.product1,
+                  MaranathaImages.promoBanner2,
                 ],
               ),
+              const MaranathaBrandShowcase(
+                images: [
+                  MaranathaImages.promoBanner1,
+                  MaranathaImages.product1,
+                  MaranathaImages.promoBanner2,
+                ],
               ),
-      ]
+
+              const SizedBox(height: MaranathaSizes.spaceBtwItems),
+
+              // <<--------------------Products-------------------->>
+              MaranathaSectionHeading(
+                title: 'You might like',
+                onPressed: () {},
+              ),
+              const SizedBox(height: MaranathaSizes.spaceBtwItems),
+
+              MaranathaGridLayout(
+                itemCount: 4,
+                itemBuilder:
+                    (_, index) => const MaranathaProductCartVertical(
+                      imageUrl: MaranathaImages.menshirt,
+                    ),
+                crossAxisCount: 4,
+              ),
+              const SizedBox(height: MaranathaSizes.spaceBtwSections),
+            ],
+          ),
+        ),
+      ],
     );
   }
 }
