@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:get/get_core/src/get_main.dart';
 import 'package:iconsax/iconsax.dart';
 import 'package:maranatha/common/styles/images/maranatha_circular_image.dart';
 import 'package:maranatha/features/personlization/screens/profile/profile.dart';

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:get/get_core/src/get_main.dart';
 import 'package:iconsax/iconsax.dart';
 import 'package:maranatha/common/styles/images/Maranatha_Rounded_images.dart';
 import 'package:maranatha/common/styles/shadows.dart';

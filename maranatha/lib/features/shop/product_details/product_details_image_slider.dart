@@ -9,12 +9,8 @@ import 'package:maranatha/utils/constants/image_strings.dart';
 import 'package:maranatha/utils/constants/sizes.dart';
 import 'package:maranatha/utils/helpers/helper_function.dart';
 
-
 class MaranathaImageSlider extends StatelessWidget {
-  const MaranathaImageSlider({
-    super.key,
-  });
-
+  const MaranathaImageSlider({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -25,12 +21,16 @@ class MaranathaImageSlider extends StatelessWidget {
         child: Stack(
           children: [
             //<<---------------Main Large Image------------------->>
-            SizedBox(height: 300, child: Padding(
-              padding: const EdgeInsets.all(MaranathaSizes.productImageRadius),
-              child: Center(child: Image(image: AssetImage(MaranathaImages.menshirt))),
-            )
+            const SizedBox(
+              height: 300,
+              child: Padding(
+                padding: EdgeInsets.all(MaranathaSizes.productImageRadius),
+                child: Center(
+                  child: Image(image: AssetImage(MaranathaImages.menshirt)),
+                ),
+              ),
             ),
-    
+
             // <<-------Image Slider--------->>
             Positioned(
               right: 0,
@@ -39,18 +39,21 @@ class MaranathaImageSlider extends StatelessWidget {
               child: SizedBox(
                 height: 80,
                 child: ListView.separated(
-                  separatorBuilder: (_, _) => const SizedBox(width: MaranathaSizes.spaceBtwItems,), 
+                  separatorBuilder:
+                      (_, _) =>
+                          const SizedBox(width: MaranathaSizes.spaceBtwItems),
                   itemCount: 6,
                   shrinkWrap: true,
                   scrollDirection: Axis.horizontal,
-                  itemBuilder: (_, index) => MaranathaRoundImage(
-                    width: 80,
-                    backgroundColor: dark ? MaranathaColors.dark : MaranathaColors.white,
-                    border: Border.all(color: MaranathaColors.primaryColor),
-                    padding: const EdgeInsets.all(MaranathaSizes.sm),
-                    imageUrl: MaranathaImages.blackjacket,
-                    ),
-                  
+                  itemBuilder:
+                      (_, index) => MaranathaRoundImage(
+                        width: 80,
+                        backgroundColor:
+                            dark ? MaranathaColors.dark : MaranathaColors.white,
+                        border: Border.all(color: MaranathaColors.primaryColor),
+                        padding: const EdgeInsets.all(MaranathaSizes.sm),
+                        imageUrl: MaranathaImages.blackjacket,
+                      ),
                 ),
               ),
             ),
@@ -58,9 +61,9 @@ class MaranathaImageSlider extends StatelessWidget {
             const MaranathaAppBar(
               showBackArrow: true,
               actions: [
-                MaranathaCircularIcon(icon: Iconsax.heart, color: Colors.red,)
+                MaranathaCircularIcon(icon: Iconsax.heart, color: Colors.red),
               ],
-            )
+            ),
           ],
         ),
       ),

@@ -3,7 +3,7 @@ import 'package:maranatha/utils/constants/sizes.dart';
 
 class MaranathaRoundImage extends StatelessWidget {
   const MaranathaRoundImage({
-    super.key, 
+    super.key,
     this.border,
     this.padding,
     this.onPressed,
@@ -42,14 +42,16 @@ class MaranathaRoundImage extends StatelessWidget {
           borderRadius: BorderRadius.circular(borderRadius),
         ),
         child: ClipRRect(
-          borderRadius: applyImagesRadius
-              ? BorderRadius.circular(borderRadius)
-              : BorderRadius.zero,
+          borderRadius:
+              applyImagesRadius
+                  ? BorderRadius.circular(borderRadius)
+                  : BorderRadius.zero,
           child: Image(
             fit: fit,
-            image: isNetworkImage
-                ? NetworkImage(imageUrl)
-                : AssetImage(imageUrl),
+            image:
+                isNetworkImage
+                    ? NetworkImage(imageUrl)
+                    : AssetImage(imageUrl) as ImageProvider,
           ),
         ),
       ),

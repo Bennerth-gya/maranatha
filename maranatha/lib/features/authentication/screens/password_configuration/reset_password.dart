@@ -1,4 +1,3 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
@@ -14,14 +13,15 @@ class ResetPassword extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isDark = MaranathaHelperFunctions.isDarkMode(context);
-    
+
     return Scaffold(
       appBar: AppBar(
         automaticallyImplyLeading: false,
         actions: [
           IconButton(
-              onPressed: () => Get.offAll(() => const LoginScreen()),
-              icon: const Icon(Iconsax.close_square))
+            onPressed: () => Get.offAll(() => const LoginScreen()),
+            icon: const Icon(Iconsax.close_square),
+          ),
         ],
       ),
       body: SingleChildScrollView(
@@ -30,7 +30,9 @@ class ResetPassword extends StatelessWidget {
           child: Column(
             children: [
               Image(
-                image: const AssetImage(MaranathaImages.deliveredEmailIllustration),
+                image: const AssetImage(
+                  MaranathaImages.deliveredEmailIllustration,
+                ),
                 width: MaranathaHelperFunctions.screenWidth() * 0.6,
               ),
               const SizedBox(height: MaranathaSizes.spaceBtwItems),

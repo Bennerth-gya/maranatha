@@ -103,7 +103,7 @@ class ProfileScreen extends StatelessWidget {
               Center(
                 child: TextButton(
                   onPressed: () {},
-                  child: Text(
+                  child: const Text(
                     'Close Account',
                     style: TextStyle(color: Colors.red),
                   ),
