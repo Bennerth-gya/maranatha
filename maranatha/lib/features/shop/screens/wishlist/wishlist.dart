@@ -16,9 +16,15 @@ class FavouriteScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: MaranathaAppBar(
-        title: Text('wishlist', style: Theme.of(context).textTheme.headlineMedium,),
+        title: Text(
+          'wishlist',
+          style: Theme.of(context).textTheme.headlineMedium,
+        ),
         actions: [
-          MaranathaCircularIcon(icon: Iconsax.add, onPressed: () => Get.to(const HomeScreen()),)
+          MaranathaCircularIcon(
+            icon: Iconsax.add,
+            onPressed: () => Get.to(const HomeScreen()),
+          ),
         ],
       ),
 
@@ -27,10 +33,16 @@ class FavouriteScreen extends StatelessWidget {
           padding: const EdgeInsets.all(MaranathaSizes.defaultSpace),
           child: Column(
             children: [
-              MaranathaGridLayout(itemCount: 6, itemBuilder: (_, index) => const MaranathaProductCartVertical(imageUrl: MaranathaImages.heater,), crossAxisCount: 2,)
+              MaranathaGridLayout(
+                itemCount: 6,
+                itemBuilder:
+                    (_, index) => const MaranathaProductCartVertical(
+                      imageUrl: MaranathaImages.heater,
+                    ),
+              ),
             ],
           ),
-          ),
+        ),
       ),
     );
   }

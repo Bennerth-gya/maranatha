@@ -8,6 +8,7 @@ import 'package:maranatha/common/widgets/list_tiles/user_profile_tile.dart';
 import 'package:maranatha/common/widgets/texts/section_heading.dart';
 import 'package:maranatha/features/personlization/screens/profile/profile.dart';
 import 'package:maranatha/features/shop/screens/address/address.dart';
+import 'package:maranatha/features/shop/screens/order/order.dart';
 
 // ⭐ Correct import
 
@@ -69,10 +70,11 @@ class SettingsScreen extends StatelessWidget {
                     subTitle: 'Add, remove products and move to checkbox',
                   ),
 
-                  const MaranathaSettingsMenuTile(
+                  MaranathaSettingsMenuTile(
                     icon: Iconsax.bag_tick,
                     title: 'My Orders',
                     subTitle: 'In-progress and Completed Orders',
+                    onTap: () => Get.to(() => const OrderScreen()),
                   ),
 
                   const MaranathaSettingsMenuTile(

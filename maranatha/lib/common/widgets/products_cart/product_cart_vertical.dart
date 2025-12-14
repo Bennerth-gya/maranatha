@@ -73,6 +73,7 @@ class MaranathaProductCartVertical extends StatelessWidget {
                         horizontal: MaranathaSizes.sm,
                         vertical: MaranathaSizes.xs,
                       ),
+
                       child: Text(
                         '25%',
                         style: Theme.of(context).textTheme.labelLarge!.apply(
@@ -102,7 +103,7 @@ class MaranathaProductCartVertical extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const MaranathaProductTitleText(
-                    title: 'Red Nike Jordan Shoes',
+                    title: 'Green Nike Jordan Shoes',
                     smallSize: true,
                   ),
                   const SizedBox(height: MaranathaSizes.spaceBtwItems / 2),

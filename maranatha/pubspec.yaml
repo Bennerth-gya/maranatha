@@ -20,7 +20,7 @@ dependencies:
   url_launcher: ^6.2.5
   carousel_slider: ^5.0.0
   flutter_native_splash: ^2.4.6
-  smooth_page_indicator: ^1.2.1
+  smooth_page_indicator: ^2.0.1
 
   # Icons
   iconsax: ^0.0.8
@@ -33,7 +33,7 @@ dependencies:
   get_storage: ^2.1.1
 
   # Product Specific
-  readmore: ^2.2.0
+  readmore: ^3.0.0
   carousel_slider_x: ^6.0.7
   flutter_rating_bar: ^4.0.1
 
@@ -41,7 +41,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   # The flutter_lints version ^3.0.0 is correct and compatible.
-  flutter_lints: ^3.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true

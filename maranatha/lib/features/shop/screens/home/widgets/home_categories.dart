@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:maranatha/common/widgets/image_text_widgets/vertical_image_text.dart';
+import 'package:maranatha/features/shop/screens/sub_categories/sub_categories.dart';
 import 'package:maranatha/utils/constants/image_strings.dart';
 
-
 class MaranathaHomeCategories extends StatelessWidget {
-  const MaranathaHomeCategories({
-    super.key,
-  });
+  const MaranathaHomeCategories({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -22,7 +22,7 @@ class MaranathaHomeCategories extends StatelessWidget {
           itemBuilder: (_, index) {
             return MaranathaVerticalImageText(
               title: 'Shoes',
-              onTap: () {},
+              onTap: () => Get.to(() => const SubCategoriesScreen()),
               image: MaranathaImages.darkAppLogo,
               textColor: Colors.white24,
             );
@@ -46,7 +46,7 @@ class MaranathaHomeCategories extends StatelessWidget {
           itemBuilder: (_, index) {
             return MaranathaVerticalImageText(
               title: 'Shoes',
-              onTap: () {},
+              onTap: () => Get.to(() => const SubCategoriesScreen()),
               image: MaranathaImages.darkAppLogo,
               textColor: Colors.white24,
             );

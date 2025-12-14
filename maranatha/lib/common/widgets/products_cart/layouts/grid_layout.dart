@@ -7,7 +7,6 @@ class MaranathaGridLayout extends StatelessWidget {
     required this.itemCount,
     required this.itemBuilder,
     this.mainAxisExtent = 288,
-    required int crossAxisCount,
   });
   final int itemCount;
   final double? mainAxisExtent;
@@ -15,20 +14,13 @@ class MaranathaGridLayout extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final screenWidth = MediaQuery.of(context).size.width;
-    int crossAxisCount = 2;
-    if (screenWidth >= 1200) {
-      crossAxisCount = 6;
-    } else if (screenWidth >= 900) {
-      crossAxisCount = 4;
-    }
     return GridView.builder(
       shrinkWrap: true,
       itemCount: itemCount,
       padding: EdgeInsets.zero,
       physics: const NeverScrollableScrollPhysics(),
       gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-        crossAxisCount: crossAxisCount,
+        crossAxisCount: 2,
         mainAxisExtent: mainAxisExtent,
         mainAxisSpacing: MaranathaSizes.gridViewSpacing,
         crossAxisSpacing: MaranathaSizes.gridViewSpacing,

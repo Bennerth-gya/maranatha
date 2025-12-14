@@ -50,7 +50,6 @@ class MaranathaCategoryTab extends StatelessWidget {
                     (_, index) => const MaranathaProductCartVertical(
                       imageUrl: MaranathaImages.menshirt,
                     ),
-                crossAxisCount: 4,
               ),
               const SizedBox(height: MaranathaSizes.spaceBtwSections),
             ],

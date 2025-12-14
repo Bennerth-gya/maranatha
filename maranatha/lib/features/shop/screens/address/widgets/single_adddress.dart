@@ -34,13 +34,14 @@ class MaranathaSingleAddress extends StatelessWidget {
             right: 5,
             top: 0,
             child: Icon(
-              selectedAddress ? Iconsax.location5 : null,
+              Iconsax.location5,
+              size: 22,
               color:
                   selectedAddress
-                      ? isDarkMode
+                      ? (isDarkMode
                           ? MaranathaColors.white
-                          : Colors.transparent
-                      : null,
+                          : MaranathaColors.primaryColor)
+                      : Colors.transparent,
             ),
           ),
           Column(

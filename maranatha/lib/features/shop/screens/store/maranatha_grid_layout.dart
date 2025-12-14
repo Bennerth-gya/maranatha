@@ -9,7 +9,7 @@ import 'package:maranatha/utils/constants/sizes.dart';
 import 'package:maranatha/utils/helpers/helper_function.dart';
 
 class MaranathaBrandCard extends StatelessWidget {
-  const MaranathaBrandCard({super.key});
+  const MaranathaBrandCard({super.key, required bool showBorder});
 
   @override
   Widget build(BuildContext context) {

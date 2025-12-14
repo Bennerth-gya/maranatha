@@ -76,4 +76,8 @@ class MaranathaImages {
   static const String woodenbed = 'assets/images/products/wooden_bed.jpg';
   static const String embil = 'assets/images/products/embil.jpeg';
   static const String blackjacket = 'assets/images/products/black_jacket.jpeg';
+  static const String laptops = 'assets/images/products/laptops.webp';
+  static const String perfume = 'assets/images/products/creed.webp';
+  static const String africanslippers =
+      'assets/images/products/african slippers.jpg';
 }

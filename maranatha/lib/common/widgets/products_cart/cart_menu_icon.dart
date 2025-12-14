@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:iconsax/iconsax.dart';
+import 'package:maranatha/features/shop/screens/cart/cart.dart';
 import 'package:maranatha/utils/helpers/helper_function.dart';
 
 class MaranathaCartCounterIcon extends StatelessWidget {
@@ -28,7 +31,7 @@ class MaranathaCartCounterIcon extends StatelessWidget {
     return Stack(
       children: [
         IconButton(
-          onPressed: onPressed ?? () {},
+          onPressed: () => Get.to(() => CartScreen()),
           icon: Icon(
             Iconsax.shopping_bag,
             color: iconColor ?? defaultIconColor,
