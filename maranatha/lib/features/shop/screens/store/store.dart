@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 import 'package:maranatha/common/widgets/appbar/appbar.dart';
 import 'package:maranatha/common/widgets/appbar/tabbar.dart';
 import 'package:maranatha/common/widgets/custom_shapes/containers/search_container.dart';
@@ -76,7 +77,7 @@ class StoreScreen extends StatelessWidget {
                         itemCount: 4,
                         mainAxisExtent: 80,
                         itemBuilder: (_, index) {
-                          return const MaranathaBrandCart(showBorder: false);
+                          return const MaranathaBrandCart(showBorder: true);
                         },
                       ),
                     ],

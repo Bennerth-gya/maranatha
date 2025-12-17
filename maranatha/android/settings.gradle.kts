@@ -21,6 +21,9 @@ plugins {
 
     // UPDATED AGP from 8.7.0 → 8.9.1 (required by androidx.core 1.17.0)
     id("com.android.application") version "8.9.1" apply false
+    // START: FlutterFire Configuration
+    id("com.google.gms.google-services") version("4.3.15") apply false
+    // END: FlutterFire Configuration
 
     // Kotlin already correct
     id("org.jetbrains.kotlin.android") version "2.1.0" apply false

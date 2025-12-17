@@ -36,6 +36,8 @@ dependencies:
   readmore: ^3.0.0
   carousel_slider_x: ^6.0.7
   flutter_rating_bar: ^4.0.1
+  firebase_core: ^4.3.0
+  
 
 dev_dependencies:
   flutter_test:

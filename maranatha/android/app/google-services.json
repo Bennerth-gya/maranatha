@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1058415533284",
+    "project_id": "unimart-e4bfd",
+    "storage_bucket": "unimart-e4bfd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1058415533284:android:e6a2593134528fc22ee0f1",
+        "android_client_info": {
+          "package_name": "com.example.maranatha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2zvHKJl_2VLcxOAaew7h4CIlMxLeJkQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
