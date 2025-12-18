@@ -53,6 +53,7 @@ class MaranathaImages {
   static const String promoBanner2 = 'assets/images/banners/promo-banner2.jpg';
   static const String promoBanner3 = 'assets/images/banners/promo-banner3.avif';
   static const String promoBanner4 = 'assets/images/banners/promo-banner4.jpeg';
+  static const String paypallogo = 'assets/images/banners/paypal_logo.png';
 
   // --Profile
   static const String user = 'assets/images/user/user_icon.webp';

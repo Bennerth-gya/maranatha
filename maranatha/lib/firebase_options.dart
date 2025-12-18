@@ -63,6 +63,8 @@ class DefaultFirebaseOptions {
     messagingSenderId: '1058415533284',
     projectId: 'unimart-e4bfd',
     storageBucket: 'unimart-e4bfd.firebasestorage.app',
+    androidClientId: '1058415533284-as2j16rh6qnlqqgo9grr8a8plfjg7ckv.apps.googleusercontent.com',
+    iosClientId: '1058415533284-vnieec5llkrrlc0k0tiq73f8oaifqt42.apps.googleusercontent.com',
     iosBundleId: 'com.example.maranatha',
   );
 
@@ -72,6 +74,8 @@ class DefaultFirebaseOptions {
     messagingSenderId: '1058415533284',
     projectId: 'unimart-e4bfd',
     storageBucket: 'unimart-e4bfd.firebasestorage.app',
+    androidClientId: '1058415533284-as2j16rh6qnlqqgo9grr8a8plfjg7ckv.apps.googleusercontent.com',
+    iosClientId: '1058415533284-vnieec5llkrrlc0k0tiq73f8oaifqt42.apps.googleusercontent.com',
     iosBundleId: 'com.example.maranatha',
   );
 
@@ -83,4 +87,5 @@ class DefaultFirebaseOptions {
     authDomain: 'unimart-e4bfd.firebaseapp.com',
     storageBucket: 'unimart-e4bfd.firebasestorage.app',
   );
+
 }

@@ -12,7 +12,20 @@
           "package_name": "com.example.maranatha"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "1058415533284-as2j16rh6qnlqqgo9grr8a8plfjg7ckv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.maranatha",
+            "certificate_hash": "ad394ac04ff3c9131af01d543f5444dbc13b7c06"
+          }
+        },
+        {
+          "client_id": "1058415533284-906lft04t7ilncn0s3i55eqimf49dm2o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyD2zvHKJl_2VLcxOAaew7h4CIlMxLeJkQA"
@@ -20,7 +33,19 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1058415533284-906lft04t7ilncn0s3i55eqimf49dm2o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1058415533284-vnieec5llkrrlc0k0tiq73f8oaifqt42.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.maranatha"
+              }
+            }
+          ]
         }
       }
     }

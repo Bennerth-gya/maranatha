@@ -30,7 +30,7 @@ class MaranathaBillingPaymentSection extends StatelessWidget {
                   dark ? MaranathaColors.light : MaranathaColors.white,
               padding: const EdgeInsets.all(MaranathaSizes.sm),
               child: const Image(
-                image: AssetImage(MaranathaImages.google),
+                image: AssetImage(MaranathaImages.paypallogo),
                 fit: BoxFit.contain,
               ),
             ),
