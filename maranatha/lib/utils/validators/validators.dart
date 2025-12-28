@@ -1,5 +1,13 @@
 
 class Maranathavalidator {
+
+  static String? validateEmptyText(String? firstName, String? lastName) {
+   if (value => null || value.isEmpty) {
+      return '$firstName is required';
+    }
+    return null;
+  }
+
   static String? validateEmail(String? value) {
     if (value == null || value.isEmpty) {
       return 'Email is required';

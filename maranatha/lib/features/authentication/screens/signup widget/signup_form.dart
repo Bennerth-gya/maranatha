@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:iconsax/iconsax.dart';
+import 'package:maranatha/features/authentication/screens/signup%20widget/signup_controller.dart';
 import 'package:maranatha/features/authentication/screens/signup%20widget/verify_email.dart';
 import 'package:maranatha/utils/constants/sizes.dart';
 import 'package:maranatha/utils/constants/text_strings.dart';
 import 'package:maranatha/utils/helpers/helper_function.dart';
+import 'package:maranatha/utils/validators/validators.dart';
 
 class MaranathaSignUpForm extends StatelessWidget {
   const MaranathaSignUpForm({
@@ -17,14 +19,18 @@ class MaranathaSignUpForm extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final isDark = MaranathaHelperFunctions.isDarkMode(context);
+    final controller = Get.put(MaranathaSignUpController());
     
     return Form(
+      key: controller.signupFormKey,
       child: Column(
         children: [
           Row(
             children: [
               Expanded(
                 child: TextFormField(
+                  controller: controller.firstName,
+                  validator: (value) => Maranathavalidator.validateEmptyText(value, 'first name'),
                   expands: false,
                   decoration: const InputDecoration(
                     labelText: MaranathaTexts.firstName,
@@ -35,6 +41,8 @@ class MaranathaSignUpForm extends StatelessWidget {
               const SizedBox(width: MaranathaSizes.spaceBtwInputFields),
               Expanded(
                 child: TextFormField(
+                  controller: controller.lastName,
+                  validator: (value) => Maranathavalidator.validateEmptyText(value, 'last name'),
                   expands: false,
                   decoration: const InputDecoration(
                     labelText: MaranathaTexts.lastName,
@@ -48,6 +56,8 @@ class MaranathaSignUpForm extends StatelessWidget {
 
           // Username
           TextFormField(
+            controller: controller.userName,
+            validator: (value) => Maranathavalidator.validateEmptyText(value, 'username'),
             decoration: const InputDecoration(
               labelText: MaranathaTexts.userName,
               prefixIcon: Icon(Iconsax.user_edit),
@@ -57,6 +67,8 @@ class MaranathaSignUpForm extends StatelessWidget {
 
           // Email
           TextFormField(
+            controller: controller.email,
+            validator: (value) => Maranathavalidator.validateEmail(value),
             decoration: const InputDecoration(
               labelText: MaranathaTexts.email,
               prefixIcon: Icon(Iconsax.direct),
@@ -66,6 +78,7 @@ class MaranathaSignUpForm extends StatelessWidget {
 
           // Phone number
           TextFormField(
+            validator: (value) => Maranathavalidator.validatePhoneNumber(value),
             decoration: const InputDecoration(
               labelText: MaranathaTexts.phoneNo,
               prefixIcon: Icon(Iconsax.call),
@@ -75,6 +88,8 @@ class MaranathaSignUpForm extends StatelessWidget {
 
           // Password
           TextFormField(
+            controller: controller.password,
+            validator: (value) => Maranathavalidator.validatePassword(value),
             obscureText: true,
             decoration: const InputDecoration(
               labelText: MaranathaTexts.password,
@@ -131,7 +146,7 @@ class MaranathaSignUpForm extends StatelessWidget {
           SizedBox(
             width: double.infinity,
             child: ElevatedButton(
-              onPressed: () => Get.to(() => const verifyEmailScreen()),
+              onPressed: () => controller.signup(),
               style: ElevatedButton.styleFrom(
                 backgroundColor: isDark ? Colors.white : Colors.blue,
                 foregroundColor: isDark ? Colors.black : Colors.white,
